@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FACES – Hall of Mirrors (v2)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-wrapper">
+    <div id="title-overlay" class="overlay visible">
+      <div class="panel">
+        <h1>FACES – HALL OF MIRRORS</h1>
+        <p class="subtitle">Jordan Reece</p>
+        <p>Third‑person endless runner through a burning hall of mirrors. Avoid the fire and the ghouls in the glass. Reach the ringing phone.</p>
+        <p class="hint">A / D or ◀ ▶ to move · Space to jump · Enter to start</p>
+        <button id="start-button">Run the hall</button>
+      </div>
+    </div>
+
+    <div id="end-overlay" class="overlay">
+      <div class="panel">
+        <h1 id="end-title">CALL DROPPED</h1>
+        <p id="end-text">You didn&apos;t make it to the phone.</p>
+        <button id="restart-button">Run again</button>
+      </div>
+    </div>
+
+    <canvas id="game-canvas" width="960" height="540"></canvas>
+
+    <div id="hud">
+      <div class="hud-item">
+        <span class="label">Distance</span><span id="distance-value">0 m</span>
+      </div>
+      <div class="hud-item">
+        <span class="label">Hall phase</span><span id="phase-value">Intro</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
